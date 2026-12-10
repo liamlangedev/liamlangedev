@@ -1,18 +1,4 @@
-### 1 · Wie jetzt
-
-![Wie jetzt](schnee-wie-jetzt.gif)
-
-### 2 · Weniger Flocken
-
-![Weniger Flocken](schnee-weniger.gif)
-
-### 3 · Kleinere Flocken
-
-![Kleinere Flocken](schnee-kleiner.gif)
-
-### 4 · Gemischt
-
-![Gemischt](schnee-gemischt.gif)
+![Lübeck und Robotik im Schnee](schnee-final.gif)
 
 # Liam Lange
 
