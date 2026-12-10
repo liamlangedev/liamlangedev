@@ -1,4 +1,4 @@
-![Lübeck und Robotik](banner-schnee.gif)
+![Lübeck und Robotik](banner-schnee-v2.gif)
 
 # Liam Lange
 
